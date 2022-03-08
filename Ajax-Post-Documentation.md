@@ -2,6 +2,7 @@
 
 * Add markup for the form with out form tags.
 * Add An Action method for get type in controller.
+
 `[HttpGet]
         public IActionResult SubmitAjaxForm()
         {

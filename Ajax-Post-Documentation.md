@@ -5,9 +5,9 @@
 
 `[HttpGet]
         public IActionResult SubmitAjaxForm()
-        {
-            return View();
-        }`
+{
+return View();
+}`
 * Add a form markup to view with following code.
 `    <form asp-action="SubmitAjaxForm" asp-controller="Home" enctype="multipart/form-data"
         data-ajax="true" 
